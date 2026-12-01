@@ -1,0 +1,153 @@
+{
+  "verified_at_utc": "2026-12-01T22:25:14.389182+00:00",
+  "source": {
+    "rows": 100000,
+    "bytes": 7063247,
+    "sha256": "6a4733317f056783d94507794dee8d5136a9ca7b609e446eac6839b5119a1571",
+    "unique_rows": 100000,
+    "sum_amount_cents": 300438042,
+    "pickup_days": [
+      "2002-12-31",
+      "2009-01-01",
+      "2023-12-31",
+      "2024-01-01",
+      "2024-01-02",
+      "2024-01-03"
+    ],
+    "rows_outside_january_2024": 13,
+    "negative_amount_rows": 1586,
+    "negative_distance_rows": 0
+  },
+  "identity": {
+    "username": "team27",
+    "database": "idp"
+  },
+  "internal_rows": 100000,
+  "all_eight_columns_and_duplicates_match_csv": true,
+  "distribution": {
+    "0": 49887,
+    "1": 50113
+  },
+  "max_to_min_segment_ratio": 1.0045302383386454,
+  "daily": [
+    {
+      "pickup_day": "2002-12-31",
+      "trip_count": "2",
+      "revenue": "0.00000000000000000000",
+      "average_distance": "0.630000"
+    },
+    {
+      "pickup_day": "2009-01-01",
+      "trip_count": "1",
+      "revenue": "9.4000000000000000",
+      "average_distance": "0.460000"
+    },
+    {
+      "pickup_day": "2023-12-31",
+      "trip_count": "10",
+      "revenue": "224.6200000000000000",
+      "average_distance": "2.601000"
+    },
+    {
+      "pickup_day": "2024-01-01",
+      "trip_count": "70495",
+      "revenue": "2142721.650000000000",
+      "average_distance": "4.226508"
+    },
+    {
+      "pickup_day": "2024-01-02",
+      "trip_count": "29491",
+      "revenue": "861406.750000000000",
+      "average_distance": "4.152281"
+    },
+    {
+      "pickup_day": "2024-01-03",
+      "trip_count": "1",
+      "revenue": "18.0000000000000000",
+      "average_distance": "1.410000"
+    }
+  ],
+  "analytics_by_vendor": [
+    {
+      "vendor_id": "1",
+      "trip_count": "22872",
+      "revenue": "649866.920000000000",
+      "average_distance": "3.902803"
+    },
+    {
+      "vendor_id": "2",
+      "trip_count": "77128",
+      "revenue": "2354513.500000000000",
+      "average_distance": "4.293731"
+    }
+  ],
+  "analytics_join_boroughs": [
+    {
+      "borough": "Manhattan",
+      "trip_count": "84717",
+      "revenue": "1997917.310000000000",
+      "average_distance": "2.802969"
+    },
+    {
+      "borough": "Queens",
+      "trip_count": "13464",
+      "revenue": "935125.500000000000",
+      "average_distance": "12.878726"
+    },
+    {
+      "borough": "Brooklyn",
+      "trip_count": "1087",
+      "revenue": "35329.080000000000",
+      "average_distance": "5.954480"
+    },
+    {
+      "borough": "Unknown",
+      "trip_count": "508",
+      "revenue": "24653.200000000000",
+      "average_distance": "3.363642"
+    },
+    {
+      "borough": "Bronx",
+      "trip_count": "191",
+      "revenue": "8201.2300000000000000",
+      "average_distance": "7.104136"
+    },
+    {
+      "borough": "EWR",
+      "trip_count": "29",
+      "revenue": "2803.8600000000000000",
+      "average_distance": "0.590690"
+    },
+    {
+      "borough": "Staten Island",
+      "trip_count": "4",
+      "revenue": "350.2400000000000000",
+      "average_distance": "4.550000"
+    }
+  ],
+  "unmatched_zone_rows": 0,
+  "database_sizes": {
+    "team27_taxi": {
+      "segment_bytes": {
+        "0": 4325376,
+        "1": 4358144
+      },
+      "coordinator_local_bytes": 32768,
+      "total_bytes": 8716288
+    },
+    "team27_daily": {
+      "segment_bytes": {
+        "0": 65536,
+        "1": 65536
+      },
+      "coordinator_local_bytes": 32768,
+      "total_bytes": 163840
+    }
+  },
+  "database_total_bytes": 8880128,
+  "status": "PASS",
+  "cleanup": {
+    "external_table_removed": true,
+    "temporary_csv_removed": true
+  }
+}

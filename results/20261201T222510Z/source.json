@@ -1,0 +1,21 @@
+{
+  "verified_at_utc": "2026-12-01T22:25:12.023229+00:00",
+  "source": {
+    "rows": 100000,
+    "bytes": 7063247,
+    "sha256": "6a4733317f056783d94507794dee8d5136a9ca7b609e446eac6839b5119a1571",
+    "unique_rows": 100000,
+    "sum_amount_cents": 300438042,
+    "pickup_days": [
+      "2002-12-31",
+      "2009-01-01",
+      "2023-12-31",
+      "2024-01-01",
+      "2024-01-02",
+      "2024-01-03"
+    ],
+    "rows_outside_january_2024": 13,
+    "negative_amount_rows": 1586,
+    "negative_distance_rows": 0
+  }
+}

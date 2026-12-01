@@ -1,0 +1,2 @@
+\set ON_ERROR_STOP on
+DROP EXTERNAL TABLE IF EXISTS team27.team27_ext;

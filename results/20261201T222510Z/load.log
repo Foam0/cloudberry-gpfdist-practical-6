@@ -1,0 +1,27 @@
+BEGIN
+SET
+DROP FOREIGN TABLE
+DROP TABLE
+DROP TABLE
+CREATE EXTERNAL TABLE
+ external_rows
+---------------
+        100000
+(1 row)
+
+ external_count_matches_csv
+----------------------------
+                          1
+(1 row)
+
+CREATE TABLE
+INSERT 0 100000
+ internal_count_matches_csv
+----------------------------
+                          1
+(1 row)
+
+SELECT 6
+ANALYZE
+ANALYZE
+COMMIT

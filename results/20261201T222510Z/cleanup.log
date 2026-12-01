@@ -1,0 +1,2 @@
+psql:/home/team27/cloudberry-practical-6/sql/cleanup.sql:2: NOTICE:  foreign table "team27_ext" does not exist, skipping
+DROP FOREIGN TABLE
